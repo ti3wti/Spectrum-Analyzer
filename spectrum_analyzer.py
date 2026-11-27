@@ -25,7 +25,7 @@ import pyqtgraph.exporters
 VERSION = "1.0"
 FECHA = "noviembre 2026"
 AUTOR = "TI3WTI — William Marín"
-REPO = ""   # URL del repositorio en GitHub (se completa al publicarlo)
+REPO = "https://github.com/ti3wti/Spectrum-Analyzer"
 
 CARPETA = os.path.dirname(os.path.abspath(__file__))
 AJUSTES = QtCore.QSettings(os.path.join(CARPETA, "ajustes.ini"), QtCore.QSettings.IniFormat)
